@@ -1,2 +1,2 @@
-# FinalYearML
-Coding up the theory in my ML module to help me learn better :)
+# IbraML
+ML from scratch in C++ ! 
